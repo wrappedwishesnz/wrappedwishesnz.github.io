@@ -2,10 +2,10 @@
 
 .wrap {
   @include wrap;
-  padding: 110px 0;
+  padding-block: 80px;
 
   @include mobile {
-    padding: 76px 0;
+    padding-block: 48px;
   }
 }
 
@@ -26,7 +26,7 @@
 
 .grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr));
   gap: 28px;
 
   @include tablet {
@@ -47,13 +47,6 @@
   &:nth-child(2) {
     rotate: 1.2deg;
   }
-}
-
-.stars {
-  color: var(--gold);
-  letter-spacing: 3px;
-  font-size: 14px;
-  margin-bottom: 16px;
 }
 
 .quote {

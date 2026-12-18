@@ -1,169 +1,102 @@
 @use "@/styles/mixins" as *;
 
 .hero {
-  position: relative;
-  padding: 168px 0 110px;
+  padding: 134px 0 72px;
   background:
     radial-gradient(
-      ellipse 60% 50% at 82% 12%,
-      rgb(217 143 160 / 16%),
-      transparent 60%
+      ellipse at 86% 35%,
+      rgb(217 143 160 / 20%),
+      transparent 54%
     ),
     radial-gradient(
-      ellipse 50% 40% at 8% 85%,
+      ellipse at bottom left,
       rgb(var(--gold-rgb) / 12%),
-      transparent 60%
+      transparent 42%
     ),
     var(--paper);
-  overflow: hidden;
 
-  @include mobile {
-    padding: 140px 0 80px;
+  @include tablet {
+    padding: 108px 0 48px;
   }
 }
 
 .inner {
   @include wrap;
   display: grid;
-  grid-template-columns: 1.05fr 0.95fr;
-  gap: 60px;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 48px;
   align-items: center;
 
   @include tablet {
     grid-template-columns: 1fr;
+    gap: 34px;
+    justify-items: center;
+    text-align: center;
   }
 }
 
 .copy {
   h1 {
-    font-size: clamp(38px, 5.2vw, 50px);
-    margin: 18px 0 22px;
-    color: var(--ink);
+    font-size: clamp(36px, 5vw, 56px);
+    margin: 16px 0 20px;
+    text-wrap: balance;
 
     em {
-      font-style: italic;
       color: var(--wine);
+      font-style: italic;
     }
   }
 
   p {
-    font-size: 17.5px;
-    color: var(--ink-soft);
     max-width: 460px;
-    margin-bottom: 34px;
+    margin-bottom: 30px;
+  }
+
+  @include tablet {
+    max-width: 580px;
+
+    p {
+      margin: 0 auto 22px;
+      font-size: 16px;
+    }
   }
 }
 
 .ctas {
   display: flex;
-  gap: 16px;
   flex-wrap: wrap;
+  gap: 12px;
+
+  @include tablet {
+    justify-content: center;
+  }
+
+  @media (max-width: 510px) {
+    a {
+      width: 100%;
+    }
+  }
 }
 
 .art {
   position: relative;
-  height: 460px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  width: min(96%, 460px);
+  justify-self: center;
+  border-radius: 46% 46% 24px 24px;
+  box-shadow: var(--shadow);
 
-  @include tablet {
-    height: 340px;
-    order: -1;
+  &::before {
+    content: "";
+    position: absolute;
+    inset: -9px;
+    border: 1px solid var(--gold);
+    border-radius: inherit;
   }
 
-  svg {
+  img {
+    display: block;
     width: 100%;
-    height: 100%;
-    max-width: 420px;
+    height: auto;
+    border-radius: inherit;
   }
-}
-
-.lid {
-  transform-origin: 210px 210px;
-  animation: lidIn 0.9s var(--ease) 0.15s both;
-}
-
-.bow {
-  transform-origin: 210px 178px;
-  animation: bowIn 0.9s cubic-bezier(0.34, 1.56, 0.64, 1) 0.4s both;
-}
-
-@keyframes lidIn {
-  from {
-    transform: translateY(-6px) rotate(-3deg);
-    opacity: 0;
-  }
-  to {
-    transform: translateY(0) rotate(0deg);
-    opacity: 1;
-  }
-}
-
-@keyframes bowIn {
-  from {
-    transform: scale(0.7) rotate(-8deg);
-    opacity: 0;
-  }
-  to {
-    transform: scale(1) rotate(0deg);
-    opacity: 1;
-  }
-}
-
-.floaty {
-  position: absolute;
-  border-radius: 50%;
-  animation: drift 9s ease-in-out infinite;
-}
-
-.f1 {
-  width: 10px;
-  height: 10px;
-  background: var(--gold);
-  top: 12%;
-  left: 10%;
-}
-.f2 {
-  width: 7px;
-  height: 7px;
-  background: var(--rose);
-  top: 70%;
-  left: 6%;
-  animation-delay: 1.4s;
-}
-.f3 {
-  width: 9px;
-  height: 9px;
-  background: var(--sage);
-  top: 18%;
-  right: 8%;
-  animation-delay: 2.6s;
-}
-.f4 {
-  width: 6px;
-  height: 6px;
-  background: var(--wine);
-  bottom: 14%;
-  right: 14%;
-  animation-delay: 0.8s;
-}
-
-@keyframes drift {
-  0%,
-  100% {
-    transform: translateY(0) translateX(0);
-    opacity: 0.75;
-  }
-  50% {
-    transform: translateY(-16px) translateX(6px);
-    opacity: 1;
-  }
-}
-
-.deckle {
-  display: block;
-  width: 100%;
-  height: 46px;
-  margin-top: -2px;
 }

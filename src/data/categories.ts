@@ -19,7 +19,7 @@ export const categories: Category[] = [
     name: "Party Favours",
     description:
       "Thoughtful little gifts and fun surprises to make every celebration memorable.",
-    image: "/categories/party-favours.jpg",
+    image: "/categories/party-favours.webp",
     subcategories: [] as Subcategory[],
   },
   {
@@ -27,7 +27,7 @@ export const categories: Category[] = [
     name: "Cake Toppers",
     description:
       "Personalised cake toppers made to match your celebration, theme and special moment.",
-    image: "/categories/cake-toppers.jpg",
+    image: "/categories/cake-toppers.webp",
     detailsPath: "/cake-toppers",
     subcategories: [] as Subcategory[],
   },
@@ -36,7 +36,7 @@ export const categories: Category[] = [
     name: "Gifts & Keepsakes",
     description:
       "Custom gifts and keepsakes made to celebrate birthdays, memories and special occasions.",
-    image: "/categories/gift-hampers.jpg",
+    image: "/categories/gift-hampers.webp",
     subcategories: [
       {
         slug: "magnets",
@@ -52,7 +52,7 @@ export const categories: Category[] = [
     name: "Plaster Art & Craft Kits",
     description:
       "Creative paint-your-own activities for parties, playtime, gifts and little artists.",
-    image: "/categories/plaster-crafts.jpg",
+    image: "/categories/plaster-crafts.webp",
     detailsPath: "/paint-your-own-plaster-kits",
     subcategories: [] as Subcategory[],
   },

@@ -6,7 +6,7 @@ const faqs = [
   {
     question: "How long does my order take to make?",
     answer:
-      "Because our products are made to order, preparation times can vary depending on the item and how busy our little studio is. Please check the product page for the current turnaround time before ordering.",
+      "Making time depends on the item, quantity and our current orders. Allow extra time for the courier. Tell us your event date and delivery town when you enquire so we can check both before you order.",
   },
   {
     question: "Can I personalise my order?",

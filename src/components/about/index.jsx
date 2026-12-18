@@ -22,35 +22,17 @@ export default function About() {
 
           <Title>A little family studio, big on detail.</Title>
           <Paragraph>
-            WrappedWishes is my little home studio in Dunedin, New Zealand — a
-            small business built around creativity, family and making things
-            with care.
+            I started WrappedWishes to turn my love of crafting into something
+            of my own. In our Dunedin home studio, I design, cut and wrap each
+            order by hand, usually with my little one nearby.
           </Paragraph>
           <Paragraph>
-            As a mum to a three-year-old and a homemaker, I started
-            WrappedWishes as a way to turn my love for crafting and creating
-            into something of my own. Most days, you'll find me designing,
-            printing, cutting, assembling and wrapping orders from our home,
-            with my little one never too far away.
+            My husband helps with the technical side, and my two trusty studio
+            partners, my printer and Cricut, rarely get a day off!
           </Paragraph>
           <Paragraph>
-            WrappedWishes may be my business, but it’s supported by the whole
-            family. My husband helps with the technical side and lends a hand
-            when needed, while our three-year-old is never too far away.
-          </Paragraph>
-          <Paragraph>
-            Of course, I couldn't do it without my two trusty studio partners
-            either — my printer and Cricut, which rarely seem to get a day off!
-          </Paragraph>
-          <Paragraph>
-            From personalised shadow boxes and keepsakes to party favours and
-            gift boxes, everything is made to order and carefully finished by
-            hand. I love taking an idea, a name or a special moment and turning
-            it into something made just for you.
-          </Paragraph>
-          <Paragraph>
-            Behind every WrappedWishes creation is a little piece of my
-            creativity, a lot of care, and the support of my family.
+            My favourite part is taking a name, a party theme or a family memory
+            and turning it into something just for you.
           </Paragraph>
         </Reveal>
       </div>

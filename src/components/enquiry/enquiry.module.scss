@@ -129,16 +129,26 @@
   font-size: 15px;
 }
 
-.success {
+.feedback {
+  // Reserve the taller message without letting either change the card width.
+  display: grid;
+  contain: inline-size;
   margin-top: 15px;
-  color: var(--success);
-  font-size: 14px;
   text-align: center;
+
+  > p {
+    grid-area: 1 / 1;
+  }
+
+  [aria-hidden="true"] {
+    visibility: hidden;
+  }
+}
+
+.success {
+  color: var(--success);
 }
 
 .error {
-  margin-top: 15px;
   color: var(--error);
-  font-size: 14px;
-  text-align: center;
 }

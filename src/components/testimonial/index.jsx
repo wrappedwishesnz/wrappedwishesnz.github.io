@@ -4,6 +4,9 @@ import styles from "./testimonial.module.scss";
 import { Eyebrow, Paragraph, Title } from "../typography";
 
 export default function Testimonials() {
+  const approved = testimonials.filter(entry => entry.approved);
+  if (!approved.length) return null;
+
   return (
     <section id="testimonials">
       <div className={styles.wrap}>
@@ -13,9 +16,8 @@ export default function Testimonials() {
         </Reveal>
 
         <div className={styles.grid}>
-          {testimonials.map(t => (
+          {approved.map(t => (
             <div className={styles.card} key={t.name}>
-              <div className={styles.stars}>★★★★★</div>
               <Paragraph className={styles.quote}>
                 &ldquo;{t.quote}&rdquo;
               </Paragraph>

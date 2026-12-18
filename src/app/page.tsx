@@ -1,6 +1,7 @@
 import Hero from "@/components/hero";
-import Offerings from "@/components/offerings";
+import Offerings, { RecentCreations } from "@/components/offerings";
 import HowItWorks from "@/components/howItWorks";
+import Testimonials from "@/components/testimonial";
 import About from "@/components/about";
 
 import type { Metadata } from "next";
@@ -42,8 +43,10 @@ export default function Home() {
       <Hero />
       <Offerings />
       <FeaturedProducts />
+      <Testimonials />
       <HowItWorks />
       <About />
+      <RecentCreations />
       <Enquiry />
     </>
   );

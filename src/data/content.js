@@ -45,17 +45,21 @@ export const steps = [
   },
 ];
 
+// Only publish customer quotes with verified wording and permission.
 export const testimonials = [
   {
+    approved: false,
     quote:
       "Absolutely beautiful shadow box — exactly what I had in mind. Will be ordering again!",
     name: "Sarah M.",
   },
   {
+    approved: false,
     quote:
       "The party bags were a huge hit. So thoughtful and unique — nothing like the shops.",
     name: "Jess T.",
   },
 ];
 
-export const galleryPlaceholders = 4;
+// Add only approved photos, each with a productSlug, image path and caption.
+export const recentCreations = [];

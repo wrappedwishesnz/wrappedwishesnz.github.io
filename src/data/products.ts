@@ -326,8 +326,6 @@ export const products: Product[] = [
       "A creative activity pack for birthday parties, playgroups, classrooms and events. Choose from 30, 40 or 50 ready-to-paint plaster figures, with options to suit your group and occasion.",
     shortDescription:
       "Ready-to-paint plaster figures for parties, classrooms and group activities.",
-    price: 30,
-    priceFrom: true,
     currency: "NZD",
     images: [
       "/products/plaster-bulk-1.jpg",
@@ -347,7 +345,7 @@ export const products: Product[] = [
     ],
     active: true,
     featured: true,
-    orderOptions: ["30-piece pack", "40-piece pack", "50-piece pack"],
+    // orderOptions: ["30-piece pack", "40-piece pack", "50-piece pack"],
   },
   {
     slug: "small-paint-your-own-plaster-kit",
@@ -373,7 +371,7 @@ export const products: Product[] = [
       "small craft gift",
     ],
     active: true,
-    orderOptions: ["1-figure packet", "2-figure packet", "3-figure packet"],
+    // orderOptions: ["1-figure packet", "2-figure packet", "3-figure packet"],
   },
 ];
 

@@ -199,8 +199,9 @@ export default async function ProductPage({ params }: Props) {
                 Enquire about this piece
               </Button>
               <Paragraph className={styles.enquiryHint} variant="small">
-                Tell us the occasion, wording, colours, quantity and date. We’ll
-                confirm the design, final price and turnaround time with you.
+                Tell us your event date and delivery town so we can check timing
+                before you order.{" "}
+                <Link href="/shipping-returns">Shipping and returns</Link>
               </Paragraph>
 
               <ul className={styles.trustList} aria-label="Product benefits">

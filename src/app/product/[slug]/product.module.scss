@@ -156,6 +156,12 @@
   line-height: 1.6;
 }
 
+.enquiryHint a {
+  color: var(--wine);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .trustList {
   display: flex;
   flex-wrap: wrap;

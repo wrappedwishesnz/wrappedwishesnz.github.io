@@ -185,18 +185,22 @@ export default function Enquiry({ isContactForm = false, productName }) {
         {loading ? "Sending..." : "Submit Enquiry"}
       </Button>
 
-      {status === "success" && (
-        <Paragraph className={styles.success} role="status" variant="small">
+      <div className={styles.feedback} role="status">
+        <Paragraph
+          className={styles.success}
+          aria-hidden={status !== "success"}
+          variant="small">
           Thanks—your enquiry has been sent. We’ll be in touch to confirm the
           details, price and current turnaround time.
         </Paragraph>
-      )}
-
-      {status === "error" && (
-        <Paragraph className={styles.error} role="alert" variant="small">
+        <Paragraph
+          className={styles.error}
+          aria-hidden={status !== "error"}
+          role="alert"
+          variant="small">
           Please complete your name, email and message, then try again.
         </Paragraph>
-      )}
+      </div>
     </form>
   );
 

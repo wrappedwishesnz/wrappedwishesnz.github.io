@@ -21,9 +21,9 @@ export default function ShippingReturnsPage() {
           title: "Processing times",
           content: (
             <Paragraph>
-              As our products are made to order, please allow time for us to
-              create your item before it is dispatched. Current processing times
-              may vary depending on the product and order volume.
+              Making time depends on the item, quantity and our current orders.
+              Include your event date and delivery town in your enquiry so we
+              can check production and courier timing before you order.
             </Paragraph>
           ),
         },
