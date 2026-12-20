@@ -1,3 +1,4 @@
+import { socialImage } from "@/data/social-image";
 import { Suspense } from "react";
 import { Metadata } from "next";
 import {
@@ -15,6 +16,7 @@ export const metadata: Metadata = {
     description:
       "Browse handmade personalised gifts and party supplies from WrappedWishes in Dunedin.",
     url: "/products",
+    images: [socialImage],
   },
 };
 

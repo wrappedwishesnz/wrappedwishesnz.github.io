@@ -1,3 +1,4 @@
+import { socialImage } from "@/data/social-image";
 import Hero from "@/components/hero";
 import Offerings, { RecentCreations } from "@/components/offerings";
 import HowItWorks from "@/components/howItWorks";
@@ -20,21 +21,14 @@ export const metadata: Metadata = {
     description:
       "Handmade personalised gifts, party bags, cake toppers and custom party supplies, made in Dunedin and delivered NZ-wide.",
     url: "/",
-    images: [
-      {
-        url: "/og-image.png",
-        width: 1200,
-        height: 630,
-        alt: "WrappedWishes logo",
-      },
-    ],
+    images: [socialImage],
   },
   twitter: {
     card: "summary_large_image",
     title: "Personalised Gifts & Party Supplies NZ | WrappedWishes",
     description:
       "Handmade personalised gifts, party bags, cake toppers and custom party supplies, made in Dunedin and delivered NZ-wide.",
-    images: ["/og-image.png"],
+    images: [socialImage],
   },
 };
 export default function Home() {

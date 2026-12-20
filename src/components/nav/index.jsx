@@ -40,8 +40,10 @@ export default function Nav() {
       } ${menuOpen ? styles.menuOpen : ""}`}>
       <div className={styles.inner}>
         <Link href="/" className={styles.logo} onClick={closeMenu}>
-          <Image alt="WrappedWishes" src={"/logo.svg"} width={40} height={40} />
-          WrappedWishes
+          <Image alt="" src="/logo.svg" width={40} height={40} />
+          <span>
+            Wrapped<span className={styles.wishes}>Wishes</span>
+          </span>
         </Link>
 
         <ul className={styles.links}>

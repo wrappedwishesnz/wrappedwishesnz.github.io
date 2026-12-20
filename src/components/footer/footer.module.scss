@@ -115,7 +115,12 @@
   }
 }
 
+.wishes {
+  color: var(--rose-soft);
+}
+
 .logo {
+  letter-spacing: -0.03em;
   align-items: center;
   color: var(--paper);
   display: inline-flex;
@@ -192,7 +197,16 @@
   margin-bottom: 18px;
 }
 
-.facebook {
+.socialLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.socialLinks a {
+  justify-content: center;
+  min-width: 124px;
+  min-height: 44px;
   align-items: center;
   border: 1px solid rgb(251 245 239 / 20%);
   border-radius: 999px;
@@ -207,8 +221,9 @@
     border-color 0.2s ease;
 
   svg {
-    height: 17px;
-    width: 17px;
+    height: 18px;
+    width: 18px;
+    flex-shrink: 0;
   }
 
   &:hover {
@@ -270,7 +285,7 @@
     font-size: 15px;
   }
 
-  .facebook {
+  .socialLinks a {
     font-size: 14px;
   }
 

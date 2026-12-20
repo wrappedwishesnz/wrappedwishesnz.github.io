@@ -1,3 +1,4 @@
+import { socialImage } from "@/data/social-image";
 import LegalPage from "@/components/legal";
 import { Paragraph } from "@/components/typography";
 import type { Metadata } from "next";
@@ -7,7 +8,7 @@ export const metadata: Metadata = {
   description:
     "Learn about processing times, NZ-wide shipping, personalised order changes, damaged items and returns at WrappedWishes.",
   alternates: { canonical: "/shipping-returns" },
-  openGraph: { url: "/shipping-returns" },
+  openGraph: { images: [socialImage], url: "/shipping-returns" },
 };
 
 export default function ShippingReturnsPage() {

@@ -1,3 +1,5 @@
+import { socialProfiles } from "@/data/social-profiles";
+import { socialImage } from "@/data/social-image";
 import type { Metadata } from "next";
 import { Fraunces, Nunito_Sans } from "next/font/google";
 import { AppContextProvider } from "@/store";
@@ -39,14 +41,7 @@ export const metadata: Metadata = {
     siteName: "WrappedWishes",
     type: "website",
     locale: "en_NZ",
-    images: [
-      {
-        url: "/og-image.png",
-        width: 1200,
-        height: 630,
-        alt: "WrappedWishes logo",
-      },
-    ],
+    images: [socialImage],
   },
 
   twitter: {
@@ -54,7 +49,7 @@ export const metadata: Metadata = {
     title: "Personalised Gifts & Party Supplies NZ | WrappedWishes",
     description:
       "Personalised gifts, birthday party bags, cake toppers and party decorations made with love in New Zealand.",
-    images: ["/og-image.png"],
+    images: [socialImage],
   },
 
   robots: {
@@ -95,7 +90,7 @@ export default function RootLayout({
           addressCountry: "NZ",
         },
         areaServed: { "@type": "Country", name: "New Zealand" },
-        sameAs: ["https://www.facebook.com/WrappedWishesNZ/"],
+        sameAs: Object.values(socialProfiles),
       },
       {
         "@type": "WebSite",
