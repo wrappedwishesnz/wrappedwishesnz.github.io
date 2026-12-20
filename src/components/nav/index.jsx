@@ -4,6 +4,7 @@ import useStickyNav from "@/hooks/useStickyNav";
 import styles from "./navs.module.scss";
 import Image from "next/image";
 import Link from "next/link";
+import { SectionLink } from "../SectionLink";
 import { Button } from "../button";
 import { Menu, X } from "lucide-react";
 
@@ -57,10 +58,10 @@ export default function Nav() {
             <Link href="/paint-your-own-plaster-kits">Plaster kits</Link>
           </li>
           <li>
-            <Link href="/#how">How it works</Link>
+            <SectionLink href="/#how">How it works</SectionLink>
           </li>
           <li>
-            <Link href="/#about">About</Link>
+            <SectionLink href="/#about">About</SectionLink>
           </li>
           <li>
             <Link href="/faq">FAQ</Link>
@@ -99,12 +100,12 @@ export default function Nav() {
           <Link href="/paint-your-own-plaster-kits" onClick={closeMenu}>
             Paint your own plaster kits
           </Link>
-          <Link href="/#how" onClick={closeMenu}>
+          <SectionLink href="/#how" onClick={closeMenu}>
             How it works
-          </Link>
-          <Link href="/#about" onClick={closeMenu}>
+          </SectionLink>
+          <SectionLink href="/#about" onClick={closeMenu}>
             About
-          </Link>
+          </SectionLink>
           <Link href="/faq" onClick={closeMenu}>
             FAQ
           </Link>

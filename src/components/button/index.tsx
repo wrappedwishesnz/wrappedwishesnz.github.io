@@ -4,6 +4,7 @@ import type {
   ButtonHTMLAttributes,
   ReactNode,
 } from "react";
+import { SectionLink } from "../SectionLink";
 import styles from "./button.module.scss";
 
 type SharedProps = {
@@ -41,10 +42,12 @@ export function Button({
 
   if ("href" in props && props.href) {
     const { href, ...anchorProps } = props;
+    const Anchor =
+      href.startsWith("#") || href.startsWith("/#") ? SectionLink : Link;
     return (
-      <Link href={href} className={buttonClassName} {...anchorProps}>
+      <Anchor href={href} className={buttonClassName} {...anchorProps}>
         {children}
-      </Link>
+      </Anchor>
     );
   }
 
