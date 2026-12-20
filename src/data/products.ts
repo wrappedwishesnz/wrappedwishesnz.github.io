@@ -332,6 +332,7 @@ export const products: Product[] = [
       "/products/plaster-bulk-2.jpg",
       "/products/plaster-bulk-3.jpg",
       "/products/plaster-bulk-4.jpg",
+      "/products/plaster-bulk-5.jpg",
     ],
     categorySlug: "plaster-crafts",
     availability: "InStock",
